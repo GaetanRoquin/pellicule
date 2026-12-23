@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#e9e4f1">
+  <title>Bérénice, douze fois</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Reenie+Beanie&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Bérénice</h1>
+    <p class="intro">Douze photos, un seul sujet. Et franchement, je comprends la pellicule.</p>
+    <div class="hero-photo" data-photos="1" data-groupe="toi"></div>
+  </header>
+
+  <main>
+
+    <!-- LE GABON ET LA DISTANCE -->
+    <section class="route">
+      <h2>Tout a commencé au Gabon</h2>
+      <p>Je t'ai rencontrée là-bas, et depuis, j'ai un petit problème de concentration.</p>
+
+      <div class="trajet">
+        <svg viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true">
+          <path pathLength="1" d="M30 6 C4 90 58 150 28 220 C6 280 52 330 32 394"/>
+        </svg>
+        <div class="ville">
+          <strong>Rouen</strong>
+          <span>Moi, il est <time id="heure-rouen">--:--</time></span>
+        </div>
+        <p class="km">environ 5 500 km</p>
+        <div class="ville">
+          <strong>Libreville</strong>
+          <span>Toi, il est <time id="heure-libreville">--:--</time></span>
+        </div>
+      </div>
+
+      <p id="decalage"></p>
+    </section>
+
+    <!-- LA PELLICULE : photos 3 à 11 -->
+    <div class="film">
+      <section>
+        <h2>T'as pas le droit d'être belle comme ça</h2>
+        <p>Il devrait y avoir une limite légale. Tu l'aurais dépassée depuis longtemps.</p>
+        <div data-photos="3,4,5" data-groupe="toi"></div>
+      </section>
+
+      <section>
+        <h2>Sérieux, princesse</h2>
+        <p>Je pensais m'habituer à ton visage. Ça n'arrive pas. À chaque photo, je recommence à zéro.</p>
+        <div data-photos="6,7,8" data-groupe="toi"></div>
+      </section>
+
+      <section>
+        <h2>Même de Rouen, je vois que toi</h2>
+        <p>Tu es à Libreville, et tu prends quand même toute la place dans ma tête.</p>
+        <div data-photos="9,10,11" data-groupe="toi"></div>
+      </section>
+    </div>
+
+    <!-- LES RAISONS -->
+    <section class="raisons">
+      <h2>Pourquoi je te kiffe autant ?</h2>
+      <p class="raison" id="raison" aria-live="polite">Appuie, j'ai une liste.</p>
+      <button class="btn" type="button" id="btn-raison">Donne-moi une raison</button>
+    </section>
+
+    <!-- SEXY : photos 2 et 12 -->
+    <section class="sexy">
+      <h2>Bon. Là, ça chauffe.</h2>
+      <p>Deux photos que j'ai dû mettre à part, pour ma santé. À dévoiler à tes risques et périls. Surtout aux miens.</p>
+      <div data-photos="2,12" data-groupe="sexy"></div>
+    </section>
+
+    <!-- LA POSE 13 -->
+    <section class="treize">
+      <h2>Il manque une photo</h2>
+      <div class="vide" id="vide"><span>place réservée</span></div>
+      <p>Douze poses, et pas une seule de nous deux. Alors j'en ai gardé une treizième.</p>
+      <p>J'ai pas encore la date. Mais la place, elle, est déjà prise.</p>
+      <p class="signature">À bientôt, princesse.</p>
+    </section>
+  </main>
+
+  <!-- PHOTO EN GRAND -->
+  <dialog id="viewer" aria-label="Photo agrandie">
+    <figure>
+      <img id="viewer-img" alt="">
+      <figcaption id="viewer-text"></figcaption>
+    </figure>
+    <div class="commandes">
+      <button type="button" id="v-prev" aria-label="Photo précédente">←</button>
+      <button type="button" id="v-close">Fermer</button>
+      <button type="button" id="v-next" aria-label="Photo suivante">→</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
